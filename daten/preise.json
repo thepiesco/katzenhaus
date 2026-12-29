@@ -1,0 +1,75 @@
+{
+ "platzhalter": true,
+ "waehrung": "EUR",
+ "groessen": {
+  "KS": {
+   "basis": 519,
+   "versand": 49,
+   "metall": {
+    "roh": 0,
+    "corten": 49,
+    "schwarz": 119,
+    "edelstahl": 109
+   },
+   "holz": {
+    "eiche": 0,
+    "eiche-dunkel": 19,
+    "nussbaum": 89,
+    "kirsche": 69,
+    "birke": 19
+   },
+   "extra": {
+    "name": 29,
+    "licht": 39,
+    "heizung": 99,
+    "app": 199
+   }
+  },
+  "KM": {
+   "basis": 599,
+   "versand": 49,
+   "metall": {
+    "roh": 0,
+    "corten": 59,
+    "schwarz": 149,
+    "edelstahl": 129
+   },
+   "holz": {
+    "eiche": 0,
+    "eiche-dunkel": 19,
+    "nussbaum": 99,
+    "kirsche": 69,
+    "birke": 19
+   },
+   "extra": {
+    "name": 29,
+    "licht": 39,
+    "heizung": 99,
+    "app": 199
+   }
+  },
+  "KL": {
+   "basis": 729,
+   "versand": 59,
+   "metall": {
+    "roh": 0,
+    "corten": 69,
+    "schwarz": 189,
+    "edelstahl": 159
+   },
+   "holz": {
+    "eiche": 0,
+    "eiche-dunkel": 19,
+    "nussbaum": 109,
+    "kirsche": 79,
+    "birke": 19
+   },
+   "extra": {
+    "name": 29,
+    "licht": 39,
+    "heizung": 99,
+    "app": 199
+   }
+  }
+ }
+}
